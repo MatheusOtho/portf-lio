@@ -1,0 +1,13 @@
+node_modules
+.next
+.preview
+reports
+.env*
+*.tsbuildinfo
+public/resumes/*
+public/certificates/*
+public/images/profile.webp
+next-env.d.ts
+
+/*.pdf
+/FotoFormatura.jpeg

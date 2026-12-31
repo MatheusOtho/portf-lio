@@ -1,0 +1,47 @@
+{
+  "name": "otho",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/manifest.mjs",
+    "dev": "next dev --webpack",
+    "prebuild": "node scripts/manifest.mjs",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint app public/*.js scripts",
+    "check": "tsc --noEmit",
+    "preview": "node scripts/preview.mjs",
+    "test": "node scripts/test.mjs",
+    "visual": "node scripts/visual.mjs",
+    "offline": "node scripts/offline.mjs",
+    "flows": "node scripts/flows.mjs",
+    "gpu": "node scripts/gpu.mjs"
+  },
+  "dependencies": {
+    "next": "^16",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.180.0",
+    "@react-three/fiber": "^9",
+    "@react-three/drei": "^10",
+    "gsap": "^3.13",
+    "zod": "^4",
+    "marked": "^17",
+    "@fontsource-variable/manrope": "^5",
+    "@fontsource-variable/sora": "^5",
+    "@fontsource-variable/space-grotesk": "^5",
+    "@fontsource/jetbrains-mono": "^5"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/node": "^24",
+    "@types/three": "^0.180.0",
+    "tailwindcss": "^4",
+    "@tailwindcss/postcss": "^4",
+    "eslint": "^9",
+    "eslint-config-next": "^16",
+    "playwright": "^1.55"
+  }
+}

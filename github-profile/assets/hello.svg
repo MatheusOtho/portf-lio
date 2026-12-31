@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="194" viewBox="0 0 960 194" color="#00ff88">
+<title>Hi, I’m Matheus Otho.</title>
+<style>
+.orbit {transform-origin:836px 97px;animation:turn 16s linear infinite}
+.cursor {animation:pulse 2s ease-in-out infinite}
+@keyframes turn {to {transform:rotate(360deg)}}
+@keyframes pulse {50% {opacity:.26}}
+@media (prefers-reduced-motion:reduce){.orbit,.cursor{animation:none}}
+</style>
+<defs>
+<linearGradient id="bg"><stop stop-color="#030706"/><stop offset="1" stop-color="#08221d"/></linearGradient>
+<linearGradient id="arc"><stop stop-color="#00ff88"/><stop offset="1" stop-color="#00e5ff"/></linearGradient>
+</defs>
+<rect width="960" height="194" rx="18" fill="url(#bg)"/>
+<text x="44" y="118" font-family="Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-2" fill="#f0f5f3">Hi, I’m Matheus Otho<tspan fill="#00ff88">.</tspan></text>
+<g transform="translate(799 60) scale(1.15625)"><path fill="currentColor" fill-rule="evenodd" d="M0 50 6 14h8l5 16 10-16h8l-6 36h-8l3-20-9 15-6-15-3 20z M41 20l6-6h12l5 6-4 24-6 6H41l-4-6z M48 22l-3 20h8l3-20z"/></g>
+<circle cx="836" cy="97" r="68" fill="none" stroke="#215348"/>
+<g class="orbit">
+<circle cx="836" cy="97" r="68" stroke="url(#arc)" stroke-width="2" fill="none" stroke-dasharray="76 138"/>
+<circle class="cursor" cx="904" cy="97" r="5" fill="#00e5ff"/>
+<circle cx="768" cy="97" r="4" fill="#00ff88"/>
+</g>
+</svg>

@@ -1,0 +1,5 @@
+# Missão do Codex
+Implemente agora o portfólio bilíngue de Matheus Otho. Leia AGENTS.md, DESIGN_SYSTEM.md, MOTION.md, CONTENT.md, ARCHITECTURE.md e as oito skills locais. Inspecione o repositório, preserve trabalho existente e adapte a estrutura. Entregue o site completo, não apenas um plano. Use skills externas instaladas quando pertinentes, sem depender delas. Priorize legibilidade e acesso imediato do recrutador ao contato.
+1. Modele conteúdo e fallbacks. Construa primeiro HTML sem animações e valide /pt e /en.
+2. Implemente a direção visual e todas as interações. Refine em navegador real com as skills locais.
+3. Execute lint, checagem TS, testes, build de produção e revisão visual. Corrija falhas e repita. Registre limitações reais, arquivos pendentes e comandos no README. Deixe pronto para Vercel sem publicar, fazer push ou contratar serviços.

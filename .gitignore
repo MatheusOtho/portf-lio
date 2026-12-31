@@ -6,7 +6,6 @@ reports
 *.tsbuildinfo
 public/resumes/*
 public/certificates/*
-public/images/profile.webp
 next-env.d.ts
 
 /*.pdf
